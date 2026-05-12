@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Rock Paper Scissors</h1>
+
+    <!-- Round tracker -->
+    <p id="round-tracker">Round <span id="current-round">0</span> / 5</p>
+
+    <div class="Choices">
+        <div class="Choice" id="rock">
+            <img src="./images/rock.png.jpeg" alt="Rock">
+        </div>
+        <div class="Choice" id="paper">
+            <img src="./images/paper.png.jpeg" alt="Paper">
+        </div>
+        <div class="Choice" id="scissors">
+            <img src="./images/scissors.png.jpeg" alt="Scissors">
+        </div>
+    </div>
+
+    <div class="ScoreBoard">
+        <div>
+            <p id="user-score">0</p>
+            <p>YOU</p>
+        </div>
+        <div>
+            <p id="computer-score">0</p>
+            <p>COMPUTER</p>
+        </div>
+    </div>
+
+    <div class="msg-container">
+        <p id="msg">Play Your Move</p>
+    </div>
+
+    <!-- Confetti canvas (sits on top of everything, pointer-events: none) -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- End-of-match popup -->
+    <div id="popup-overlay">
+        <div id="popup-box">
+            <div id="popup-icon"></div>
+            <h2 id="popup-title"></h2>
+            <p id="popup-subtitle"></p>
+            <button id="play-again-btn">Play Again 🎮</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
